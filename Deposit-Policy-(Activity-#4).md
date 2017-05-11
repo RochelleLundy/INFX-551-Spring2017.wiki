@@ -1,0 +1,1 @@
+Please see the file Deposit Policy.odt for the deposit policy write-up (by Rose Strickman)
