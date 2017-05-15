@@ -1,3 +1,5 @@
+### Deposit Policy (Rose Strickman)
+
 1. RoRoRo Recycling Repository is a submission repository: submitters must propose a deposit using a pre-existing structured form for all data uploads, from which the majority of metadata that will be applied to the data will be procured. Submissions may also be specifically requested from particular individuals, projects or agencies. No submissions may be published without review by Repository staff.
 
 2. All submissions must adhere to the following  guidelines:
